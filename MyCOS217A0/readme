@@ -1,0 +1,84 @@
+Assignment 0 readme File
+
+------------------------------------------------------------------------
+What is your name?
+
+Vikram Kakaria
+
+------------------------------------------------------------------------
+What authorized sources of information did you use to complete the
+assignment? COPY THE LIST of authorized sources of information given
+in the "Policies" web page (also available on armlab in the file
+~cos217/AuthorizedSourcesList ) to this section of the readme file,
+and edit it as appropriate.
+
+To complete this assignment, I used the following sources of
+information:
+
+The course's lectures.
+
+The course's precepts.
+
+The course's website.
+
+Documents that are referenced directly by the course's website. 
+Such documents include the course's lecture slides and precept handouts:
+O'Reilly Bash Cookbook
+
+The course's textbooks and reference manuals: C Programming
+------------------------------------------------------------------------
+What unauthorized sources of information did you use to complete the
+assignment? List any unauthorized sources of information that you used
+to complete the assignment, and describe how you used them. The course
+"Policies" web page defines unauthorized sources of information, and
+any source that you have used but not listed in the authorized sources
+should be included here. Please note that using an unauthorized source
+may trigger a course penalty, and depending on the nature of the
+interaction, may additionally require the interaction being reported
+to the Committee on Discipline. Write "None" if you used no
+unauthorized sources of information.
+
+None
+
+------------------------------------------------------------------------
+In fulfillment of the requirement from section 2.4.3 of the Academic
+Regulations in Princeton's Rights, Rules, Responsibilities guide,
+enter your name in the space below the following affirmation:
+
+This paper represents my own work in accordance with University
+regulations.
+
+Vikram Kakaria
+
+------------------------------------------------------------------------
+What is your assessment of the assignment? Was it helpful? Was it fun?
+
+I thought that this assignment was definitely helpful and taught me
+more about bash and how to issue commands directly in the terminal. I
+also enjoyed learning about programming syntax and found it interesting
+how I could create and push files from the terminal itself.
+------------------------------------------------------------------------
+(optional) What information can you provide about your submission that
+will help your grader to grade it in the most favorable light? In
+particular, what bugs are in your submission?
+
+I did not have any particular bugs present in my submission, to the best
+of my knowledge. As for help with grading, my procedure was to have a
+set of nested for loops, looping from 1 to 11 on the outside and letters
+a to z on the inside. Then, the text files were created based on these
+names, and their contents were filled.
+------------------------------------------------------------------------
+What bash command(s) did you use to generate the files in Step 3.2?
+
+for count in {1..11}; do
+for letter in {a..z}; do
+file=“${count}${letter}.txt”
+echo “$letter”>“$file”
+done
+done
+
+cat *.txt > composite.txt
+------------------------------------------------------------------------
+What is your resulting MD5 checksum from Step 3.3 (NOT 3.2!)?
+
+MD5: 18b9de12bba39eb23d05821a29d7e83c

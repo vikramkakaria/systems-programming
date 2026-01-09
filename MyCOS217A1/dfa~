@@ -1,0 +1,51 @@
+Textual representation of the DFA for decomment.c, involving
+decommenting logic for states and state transitions.
+
+States
+---------------------------------
+START (accept) <-- the start state
+   /: SLASH
+   "": STRING
+   ': CHAR
+   \n: START (line++, start new line)
+   other: START
+
+SLASH (accept)
+   /: SLASH
+   *: COMMENT
+   "": STRING
+   ': CHAR
+   \n: START (line++, start new line)
+   EOF: START
+   other: START
+
+COMMENT (reject)
+   *: STAR
+   \n: COMMENT (line++, start new line)
+   other: COMMENT
+
+STAR (reject)
+   *: STAR
+   /: START
+   \n: COMMENT (line++, start new line)
+   other: COMMENT
+
+STRING (accept)
+   "": START
+   \: ESCAPE_STRING
+   \n: STRING (line++, start new line)
+   other: STRING
+
+CHAR (accept)
+   ': START
+   \: ESCAPE_CHAR
+   \n: CHAR (line++, start new line)
+   other: CHAR
+
+ESCAPE_CHAR (accept)
+   \n: CHAR (line++, start new line)
+   other: CHAR
+
+ESCAPE_STRING (accept)
+   \n: STRING (line++, start new line)
+   other: STRING

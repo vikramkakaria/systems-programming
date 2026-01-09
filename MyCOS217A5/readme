@@ -1,0 +1,200 @@
+Assignment 5 readme File
+
+------------------------------------------------------------------------
+Student 1: What is your name?
+
+Vikram Kakaria
+
+------------------------------------------------------------------------
+Student 2: What is your name?
+
+Saurish Srivastava
+
+------------------------------------------------------------------------
+Student 1: What authorized sources of information did you use to
+complete the assignment? COPY THE LIST of authorized sources of
+information given in the "Policies" web page (also available on armlab
+in the file ~cos217/AuthorizedSourcesList ) to this section of the
+readme file, and edit it as appropriate.
+
+The course's lectures.
+
+The course's precepts.
+
+The course's website.
+
+Documents that are referenced directly by the course's website. Such
+documents include the course's lecture slides and precept handouts.
+
+The course's textbooks and reference manuals.
+
+The course's current staff members outside of class time through office
+hours.
+
+The course's current staff members outside of class time through Ed.
+
+Current Intro Lab TAs through visits to the Intro COS Lab.
+
+------------------------------------------------------------------------
+Student 2: What authorized sources of information did you use to
+complete the assignment? COPY THE LIST of authorized sources of
+information given in the "Policies" web page (also available on armlab
+in the file ~cos217/AuthorizedSourcesList ) to this section of the
+readme file, and edit it as appropriate.
+
+The course's lectures.
+
+The course's precepts.
+
+The course's website.
+
+Documents that are referenced directly by the course's website. Such
+documents include the course's lecture slides and precept handouts.
+
+The course's textbooks and reference manuals.
+
+The course's current staff members outside of class time through office
+hours.
+
+The course's current staff members outside of class time through Ed.
+
+Current Intro Lab TAs through visits to the Intro COS Lab.
+
+------------------------------------------------------------------------
+Student 1: What unauthorized sources of information did you use to
+complete the assignment? List any unauthorized sources of information
+that you used to complete the assignment, and describe how you used
+them. The course "Policies" web page defines unauthorized sources of
+information, and any source that you have used but not listed in the
+authorized sources should be included here. Please note that using an
+unauthorized source may trigger a course penalty, and depending on the
+nature of the interaction, may additionally require the interaction
+being reported to the Committee on Discipline. Write "None" if you used
+no unauthorized sources of information.
+
+None
+
+------------------------------------------------------------------------
+Student 2: What unauthorized sources of information did you use to
+complete the assignment? List any unauthorized sources of information
+that you used to complete the assignment, and describe how you used
+them. The course "Policies" web page defines unauthorized sources of
+information, and any source that you have used but not listed in the
+authorized sources should be included here. Please note that using an
+unauthorized source may trigger a course penalty, and depending on the
+nature of the interaction, may additionally require the interaction
+being reported to the Committee on Discipline. Write "None" if you used
+no unauthorized sources of information.
+
+None
+
+------------------------------------------------------------------------
+Student 1: In fulfillment of the requirement from section 2.4.3 of the
+Academic Regulations in Princeton's Rights, Rules, Responsibilities
+guide, enter your name in the space below the following affirmation:
+
+This paper represents my own work in accordance with University
+regulations.
+
+Vikram Kakaria
+
+------------------------------------------------------------------------
+Student 2: In fulfillment of the requirement from section 2.4.3 of the
+Academic Regulations in Princeton's Rights, Rules, Responsibilities
+guide, enter your name in the space below the following affirmation:
+
+This paper represents my own work in accordance with University
+regulations.
+
+Saurish Srivastava
+
+------------------------------------------------------------------------
+Student 1: What is your assessment of the assignment? Was it helpful?
+Was it fun?
+
+I thought that the assignment was interesting and taught me a lot about
+assembly language, but it was definitely pretty difficult.
+
+The challenge portion was definitely the hardest part of the
+assignment, but by far the most interesting. We were able to use some
+of the commands we learned about in lecture like cbnz to construct our
+program, and we devoted a lot of time to make sure that the exact same
+result was obtained in a short amount of time. I thought that combining
+the functions together was a great way to further optimize the code,
+and we tried to have fun with it!
+
+------------------------------------------------------------------------
+Student 2: What is your assessment of the assignment? Was it helpful?
+Was it fun?
+
+I really liked the challenge, it helped me really consider designing
+something in assembly which is functionally a lot different from
+what I have experienced in the past, and I really liked thinking
+through it!
+
+------------------------------------------------------------------------
+(optional) What information can you provide about your submission that
+will help your grader to grade it in the most favorable light? In
+particular, what bugs are in your submission?
+
+There are no bugs to the best of our knowledge. We faced some issues
+with variable scope and order of arguments in some of the assembly
+files, but the Lab TA's and the precept handouts were great for
+identifying the structure that we followed in our programs.
+
+I really appreciated the help of the Lab TA's on bigintaddopt.s,
+specifically with setting up the registers, as we tried to use these
+ideas to form the foundation of our successive optimization in the
+challenge portion. 
+
+------------------------------------------------------------------------
+What is your mywc program test plan?
+
+We had 12 tests.
+
+For the boundary tests:
+
+1. mywc01.txt: empty file — tests the lower boundary where no input is
+provided (46, 47, 52, 53, 54)
+2. mywc02.txt: single newline character — tests detection of line
+breaks without words & correct handling (46-50, 53-55)
+3. mywc03.txt: single word w/o newline — tests final word detection w/o
+line termination (46-54)
+4. mywc04.txt: contains only spaces and tabs: " \t \t" — tests whether
+whitespace w/o anything works (46-50, 53, 54)
+
+For the statement tests:
+
+1. mywc05.txt: "one two\nthree four five\n" — tests all main paths
+(standard sentence, 46-55)
+2. mywc06.txt: "word\n \t\n" — tests proper handling of tabs/spaces/
+newlines after a word (also 46-55)
+3. mywc07.txt: a real haiku that doesn't end in whitespace to test line
+53
+4. mywc08.txt: real-world c code — tests handling mixed punctutation
+(46-55 as well)
+
+For the stress tests:
+
+1. mywc09.txt: repeat 'a' 10,000 times total, all on one line — tests
+processing long sequence (46-54)
+2. mywc10.txt: randomly generated text — tests noisy input and how it
+would handle it (46-54)
+3. mywc11.txt: repeat " \t\n" 10000 times (that’s space, tab, newline)
+— tests frequent whitespace parsing (46-54)
+4. mywc12.txt: repeat "word" 1021 times and 100 lines of
+space-tab-newline — test high word count + whitespace (46-54)
+
+------------------------------------------------------------------------
+What are the CPU times consumed by the programs from Parts 2a, 2b, 2d,
+2e, and 2f to compute fib(250000) on armlab? Fill in the blanks.
+
+Part 2a:  5.259476 seconds
+
+Part 2b:  2.209913 seconds
+
+Part 2d:  5.287177 seconds
+
+Part 2e:  2.653222 seconds
+
+Part 2f:  0.416262 seconds

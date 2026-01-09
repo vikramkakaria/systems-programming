@@ -1,0 +1,333 @@
+Assignment 4 readme File
+
+------------------------------------------------------------------------
+Student 1: What is your name?
+
+Vikram Kakaria
+
+------------------------------------------------------------------------
+Student 2: What is your name?
+
+Saurish Srivastava
+
+------------------------------------------------------------------------
+Student 1: What authorized sources of information did you use to
+complete the assignment? COPY THE LIST of authorized sources of
+information given in the "Policies" web page (also available on armlab
+in the file ~cos217/AuthorizedSourcesList ) to this section of the
+readme file, and edit it as appropriate.
+
+1. The course's lectures.
+
+2. The course's precepts.
+
+3. The course's website.
+
+4. Documents that are referenced directly by the course's website.
+Such documents include the course's lecture slides and precept handouts.
+
+5. The course's textbooks and reference manuals.
+
+6. The course's current staff members outside of class time through office hours.
+
+7. Current Intro Lab TAs through visits to the Intro COS Lab.
+
+------------------------------------------------------------------------
+Student 2: What authorized sources of information did you use to
+complete the assignment? COPY THE LIST of authorized sources of
+information given in the "Policies" web page (also available on armlab
+in the file ~cos217/AuthorizedSourcesList ) to this section of the
+readme file, and edit it as appropriate.
+
+1. The course's lectures.
+
+2. The course's precepts.
+
+3. The course's website.
+
+4. Documents that are referenced directly by the course's website.
+Such documents include the course's lecture slides and precept handouts.
+
+5. The course's textbooks and reference manuals.
+
+6. The course's current staff members outside of class time through office hours.
+
+7. Current Intro Lab TAs through visits to the Intro COS Lab.
+
+------------------------------------------------------------------------
+Student 1: What unauthorized sources of information did you use to
+complete the assignment? List any unauthorized sources of information
+that you used to complete the assignment, and describe how you used
+them. The course "Policies" web page defines unauthorized sources of
+information, and any source that you have used but not listed in the
+authorized sources should be included here. Please note that using an
+unauthorized source may trigger a course penalty, and depending on the
+nature of the interaction, may additionally require the interaction
+being reported to the Committee on Discipline. Write "None" if you used
+no unauthorized sources of information.
+
+None
+
+------------------------------------------------------------------------
+Student 2: What unauthorized sources of information did you use to
+complete the assignment? List any unauthorized sources of information
+that you used to complete the assignment, and describe how you used
+them. The course "Policies" web page defines unauthorized sources of
+information, and any source that you have used but not listed in the
+authorized sources should be included here. Please note that using an
+unauthorized source may trigger a course penalty, and depending on the
+nature of the interaction, may additionally require the interaction
+being reported to the Committee on Discipline. Write "None" if you used
+no unauthorized sources of information.
+
+None
+
+------------------------------------------------------------------------
+Student 1: In fulfillment of the requirement from section 2.4.3 of the
+Academic Regulations in Princeton's Rights, Rules, Responsibilities
+guide, enter your name in the space below the following affirmation:
+
+This paper represents my own work in accordance with University
+regulations.
+
+Vikram Kakaria
+
+------------------------------------------------------------------------
+Student 2: In fulfillment of the requirement from section 2.4.3 of the
+Academic Regulations in Princeton's Rights, Rules, Responsibilities
+guide, enter your name in the space below the following affirmation:
+
+This paper represents my own work in accordance with University
+regulations.
+
+Saurish Srivastava
+
+------------------------------------------------------------------------
+Student 1: What is your assessment of the assignment? Was it helpful?
+Was it fun?
+
+It was an interesting assignment that helped me learn more about C, 
+memory management, and debugging very well. However, it was a very long
+assignment.
+
+------------------------------------------------------------------------
+Student 2: What is your assessment of the assignment? Was it helpful?
+Was it fun?
+
+It was long but definitely helped me learn the ins-and-outs of C better.
+
+------------------------------------------------------------------------
+(optional) What information can you provide about your submission that
+will help your grader to grade it in the most favorable light? In
+particular, what bugs are in your submission?
+
+There are no bugs present to the best of our knowledge. We tried to 
+resolve all memory management errors present and often had errors
+dealing with NULL pointers, but we were able to fix these.
+
+------------------------------------------------------------------------
+What warnings does splint generate for Part 2's checker, and what are
+your disagreements with them? Copy the splint warnings here, and
+express your disagreement after each warning. If there are no
+warnings, then write "None."
+
+path.h:24:5: Function Path_new declared but not defined
+A function or variable is declared, but not defined in any source code file.
+(Use -declundef to inhibit warning)
+path.h:33:5: Function Path_dup declared but not defined
+path.h:44:5: Function Path_prefix declared but not defined
+path.h:47:6: Function Path_free declared but not defined
+path.h:50:13: Function Path_getPathname declared but not defined
+path.h:56:8: Function Path_getStrLength declared but not defined
+path.h:63:5: Function Path_comparePath declared but not defined
+path.h:70:5: Function Path_compareString declared but not defined
+path.h:77:8: Function Path_getDepth declared but not defined
+path.h:86:8: Function Path_getSharedPrefixDepth declared but not defined
+path.h:94:13: Function Path_getComponent declared but not defined
+nodeDT.h:29:5: Function Node_new declared but not defined
+nodeDT.h:36:8: Function Node_free declared but not defined
+nodeDT.h:39:8: Function Node_getPath declared but not defined
+nodeDT.h:50:9: Function Node_hasChild declared but not defined
+nodeDT.h:54:8: Function Node_getNumChildren declared but not defined
+nodeDT.h:62:5: Function Node_getChild declared but not defined
+nodeDT.h:69:8: Function Node_getParent declared but not defined
+nodeDT.h:76:5: Function Node_compare declared but not defined
+nodeDT.h:85:7: Function Node_toString declared but not defined
+dynarray.h:21:12: Function DynArray_new declared but not defined
+dynarray.h:27:6: Function DynArray_free declared but not defined
+dynarray.h:33:8: Function DynArray_getLength declared but not defined
+dynarray.h:39:7: Function DynArray_get declared but not defined
+dynarray.h:46:7: Function DynArray_set declared but not defined
+dynarray.h:55:5: Function DynArray_add declared but not defined
+dynarray.h:63:5: Function DynArray_addAt declared but not defined
+dynarray.h:70:7: Function DynArray_removeAt declared but not defined
+dynarray.h:78:6: Function DynArray_toArray declared but not defined
+dynarray.h:87:26: Function DynArray_map declared but not defined
+dynarray.h:98:26: Function DynArray_sort declared but not defined
+dynarray.h:113:27: Function DynArray_search declared but not defined
+dynarray.h:129:28: Function DynArray_bsearch declared but not defined
+dt.h:26:5: Function DT_insert declared but not defined
+dt.h:32:9: Function DT_contains declared but not defined
+dt.h:45:5: Function DT_rm declared but not defined
+dt.h:53:5: Function DT_init declared but not defined
+dt.h:61:5: Function DT_destroy declared but not defined
+dt.h:74:7: Function DT_toString declared but not defined
+checkerDT.h:17:9: Function exported but not used outside checkerDT:
+                        CheckerDT_Node_isValid
+A declaration is exported, but not used outside this module. Declaration can
+use static qualifier. (Use -exportlocal to inhibit warning)
+      checkerDT.c:61:1: Definition of CheckerDT_Node_isValid
+path.h:24:5: Function Path_new exported but not declared in header file
+A declaration is exported, but does not appear in a header file. (Use
+-exportheader to inhibit warning)
+path.h:33:5: Function Path_dup exported but not declared in header file
+path.h:44:5: Function Path_prefix exported but not declared in header file
+path.h:47:6: Function Path_free exported but not declared in header file
+path.h:50:13: Function Path_getPathname exported but not declared in header
+                  file
+path.h:56:8: Function Path_getStrLength exported but not declared in header
+                  file
+path.h:63:5: Function Path_comparePath exported but not declared in header file
+path.h:70:5: Function Path_compareString exported but not declared in header
+                  file
+path.h:77:8: Function Path_getDepth exported but not declared in header file
+path.h:86:8: Function Path_getSharedPrefixDepth exported but not declared in
+                  header file
+path.h:94:13: Function Path_getComponent exported but not declared in header
+                  file
+checkerDT.h:17:9: Function CheckerDT_Node_isValid exported but not declared in
+                        header file
+      checkerDT.c:61:1: Definition of CheckerDT_Node_isValid
+checkerDT.h:28:9: Function CheckerDT_isValid exported but not declared in
+                        header file
+      checkerDT.c:134:1: Definition of CheckerDT_isValid
+dynarray.h:21:12: Function DynArray_new exported but not declared in header
+                        file
+dynarray.h:27:6: Function DynArray_free exported but not declared in header
+                  file
+dynarray.h:33:8: Function DynArray_getLength exported but not declared in
+                  header file
+dynarray.h:39:7: Function DynArray_get exported but not declared in header file
+dynarray.h:46:7: Function DynArray_set exported but not declared in header file
+dynarray.h:55:5: Function DynArray_add exported but not declared in header file
+dynarray.h:63:5: Function DynArray_addAt exported but not declared in header
+                  file
+dynarray.h:70:7: Function DynArray_removeAt exported but not declared in header
+                  file
+dynarray.h:78:6: Function DynArray_toArray exported but not declared in header
+                  file
+dynarray.h:87:26: Function DynArray_map exported but not declared in header
+                        file
+dynarray.h:98:26: Function DynArray_sort exported but not declared in header
+                        file
+dynarray.h:113:27: Function DynArray_search exported but not declared in header
+                        file
+dynarray.h:129:28: Function DynArray_bsearch exported but not declared in
+                        header file
+dt.h:26:5: Function DT_insert exported but not declared in header file
+dt.h:32:9: Function DT_contains exported but not declared in header file
+dt.h:45:5: Function DT_rm exported but not declared in header file
+dt.h:53:5: Function DT_init exported but not declared in header file
+dt.h:61:5: Function DT_destroy exported but not declared in header file
+dt.h:74:7: Function DT_toString exported but not declared in header file
+
+Majority of these warnings appears because the declarations in the respective
+header file doesn't show its definition in that file. But, our project
+structure is intentionally designed to separate the header files from the
+implementation. Let's take the Path_new function as an example: the
+definition for Path_new is in path.c (and this is true for all the
+other cases too). Also, some warnings about functions being exported
+but not used outside their module are because of our choice to leave them
+non-static for potential future extensions (which is probably what would
+happen in the real world). And since the build process links all modules together,
+we can safely ignore the warnings.
+
+
+------------------------------------------------------------------------
+What warnings does critTer generate on checkerDT.c, and what are your
+disagreements with them? Copy the critTer warnings here, and express
+your disagreement after each warning. If there are no warnings, then
+write "None."
+
+"None"
+
+------------------------------------------------------------------------
+What warnings does splint generate on your Part 3 code, and what are
+your disagreements with them? Copy the splint warnings here, and
+express your disagreement after each warning. If there are no
+warnings, then write "None."
+
+path.h:94:13: Function exported but not used outside path: Path_getComponent
+A declaration is exported, but not used outside this module. Declaration can
+use static qualifier. (Use -exportlocal to inhibit warning)
+path.c:316:1: Definition of Path_getComponent
+nodeFT.h:81:5: Function exported but not used outside nodeFT: Node_compare
+nodeFT.c:332:1: Definition of Node_compare
+
+For both of these errors, we think that even though they aren't used in other
+files, they shouldn't be static because there's a possibility that they can
+be used in the future.
+
+------------------------------------------------------------------------
+What warnings does critTer generate on your Part 3 code, and what are
+your disagreements with them? Copy the critTer warnings here, and
+express your disagreement after each warning. If there are no
+warnings, then write "None."
+
+ft.c: line 812: low priority: 
+A file should contain no more than 15 functions;
+this file contains 17 functions
+
+ft.c: line 385: medium priority:
+Do you want to validate 'pvContents' through an assert?
+
+ft.c: line 595: medium priority:
+Do you want to validate 'pvNewContents' through an assert?
+
+ft.c: line 811: low priority: 
+A source code file should contain fewer than 500 lines;
+this file contains 812 lines
+
+(1) and (4) can be ignored (from assignment instructions). For (2)
+and (3) pvContents and pvNewContents are owned by the user and not
+us, so it doesn't matter if its NULL or not (because the user
+can set it to whatever they want).
+
+
+------------------------------------------------------------------------
+For each of the five faulty BDT implementations required by Step
+1.5, identify the function where there is a bug. You do not have to
+identify the bug itself, only its location, but note that this must be
+the location of the underlying error, which is not necessarily where
+the error manifests itself or is "noticed" by the client.
+
+
+      Executable         Function with the underlying error
+===============================================================
+         ./bdtBad1        BDT_insert()
+---------------------------------------------------------------
+         ./bdtBad2        BDT_freeSubtree()
+---------------------------------------------------------------
+         ./bdtBad3        BDT_addChild()
+---------------------------------------------------------------
+         ./bdtBad4        BDT_strlenAccumulate()
+---------------------------------------------------------------
+         ./bdtBad5        BDT_findNode()
+===============================================================
+
+------------------------------------------------------------------------
+What are your critiques of the given DT implementations, as
+specified in Step 2.5?
+- Some variables are declared in the middle of functions instead of at
+the beginning in nodeDTGood(Node_new)
+- Some of the variable naming is pretty ambiguous — like in
+dtGood(preOrderTraversal) there's just random letters like "n, d, i" for
+function arguments instead of using something like pcPath, ulCount, or
+a descriptive name.
+- DT_toString in dtGood returns null in multiple instances but then
+doesn't have a corresponding error message printed to stderr that
+explains the meaning to the user of that NULL.
+- Node_compareNode and Path_getComponent could probably have been
+static functions.
+
+------------------------------------------------------------------------

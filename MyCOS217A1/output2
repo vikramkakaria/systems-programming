@@ -1,0 +1,232 @@
+#include <stdlib.h>
+#include <stdio.h>
+
+ 
+enum Statetype {START, SLASH, STAR, COMMENT, STRING, CHAR,
+   ESCAPE_STRING, ESCAPE_CHAR};
+
+ 
+enum Statetype handleStartState(int c);
+enum Statetype handleSlashState(int c);
+enum Statetype handleCommentState(int c);
+enum Statetype handleStarState(int c);
+enum Statetype handleStringState(int c);
+enum Statetype handleCharState(int c);
+enum Statetype handleEscapeStringState(int c);
+enum Statetype handleEscapeCharState(int c);
+
+ 
+
+int main(void){
+   int c;
+   int line=1;
+   int commentLine=0;
+   enum Statetype state = START;
+
+    
+   while((c=getchar()) !=EOF){
+       
+      switch(state){
+         case START:
+            state = handleStartState(c);
+            break;
+         case SLASH:
+            state = handleSlashState(c);
+             
+            if(state==COMMENT){
+               commentLine=line;
+            }
+            break;
+         case COMMENT:
+            state = handleCommentState(c);
+            break;
+         case STAR:
+            state = handleStarState(c);
+            break;
+         case STRING:
+            state = handleStringState(c);
+            break;
+         case CHAR:
+            state = handleCharState(c);
+            break;
+         case ESCAPE_STRING:
+            state = handleEscapeStringState(c);
+            break;
+         case ESCAPE_CHAR:
+            state = handleEscapeCharState(c);
+            break;
+      }
+      
+       
+      if(c=='\n'){
+         line++;
+      }
+   }
+
+    
+   if(state==SLASH){
+      putchar('/');
+   }
+      
+    
+   else if(state==COMMENT || state==STAR){
+      fprintf(stderr, "Error: line %d: unterminated comment\n",
+              commentLine);
+      exit(EXIT_FAILURE);
+   }
+   
+   return 0;
+}
+
+ 
+
+
+ 
+
+enum Statetype handleStartState(int c){
+   enum Statetype state;
+   
+   if(c=='/'){
+      state=SLASH;
+   }
+   else if(c=='"'){
+      putchar(c);
+      state=STRING;
+   }
+   else if(c=='\''){
+      putchar(c);
+      state=CHAR;
+   }
+   else{
+      putchar(c);
+      state=START;
+   }
+   return state;
+}
+
+ 
+
+enum Statetype handleSlashState(int c){
+   enum Statetype state;
+
+   if(c=='*'){
+      putchar(' ');
+      state=COMMENT;
+   }
+   else{
+      putchar('/');
+      
+      if(c=='/'){
+         state=SLASH;
+      }
+      else if(c=='"'){
+         putchar(c);
+         state=STRING;
+      }
+      else if(c=='\''){
+         putchar(c);
+         state=CHAR;
+      }
+      else{
+         putchar(c);
+         state=START;
+      }
+   }
+   return state;
+}
+
+ 
+
+enum Statetype handleCommentState(int c){
+   enum Statetype state;
+
+   if(c=='\n'){
+      putchar('\n');
+      state=COMMENT;
+   }
+   else if(c=='*'){
+      state=STAR;
+   }
+   else{
+      state=COMMENT;
+   }
+   return state;
+}
+
+ 
+
+
+enum Statetype handleStarState(int c){
+   enum Statetype state;
+
+   if(c=='/'){
+      state=START;
+   }
+   else if(c=='\n'){
+      putchar(c);
+      state=COMMENT;
+   }
+   else if(c=='*'){
+      state=STAR;
+   }
+   else{
+      state=COMMENT;
+   }
+   return state;
+}
+
+ 
+
+
+enum Statetype handleStringState(int c){
+   enum Statetype state;
+
+   if(c=='"'){
+      putchar(c);
+      state=START;
+   }
+   else if(c=='\\'){
+      putchar(c);
+      state=ESCAPE_STRING;
+   }
+   else{
+      putchar(c);
+      state=STRING;
+   }
+   return state;
+}
+
+ 
+
+
+enum Statetype handleCharState(int c){
+   enum Statetype state;
+
+   if(c=='\''){
+      putchar(c);
+      state=START;
+   }
+   else if(c=='\\'){
+      putchar(c);
+      state=ESCAPE_CHAR;
+   }
+   else{
+      putchar(c);
+      state=CHAR;
+   }
+   return state;
+}
+
+ 
+
+enum Statetype handleEscapeStringState(int c){
+   putchar(c);
+   return STRING;
+}
+
+ 
+
+enum Statetype handleEscapeCharState(int c){
+   putchar(c);
+   return CHAR;
+}

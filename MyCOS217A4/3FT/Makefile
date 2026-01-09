@@ -1,0 +1,28 @@
+GCC = gcc217
+
+.PRECIOUS: sampleft.o
+
+.PHONY: all clean
+
+all: ft
+
+clean:
+	rm -f dynarray.o path.o ft_client.o nodeFT.o ft.o ft
+
+ft: dynarray.o path.o ft_client.o nodeFT.o ft.o
+	$(GCC) -g dynarray.o path.o ft_client.o nodeFT.o ft.o -o ft
+
+dynarray.o: dynarray.c dynarray.h
+	$(GCC) -g -c dynarray.c
+
+path.o: path.c dynarray.h path.h a4def.h
+	$(GCC) -g -c path.c
+
+ft_client.o: ft_client.c ft.h a4def.h
+	$(GCC) -g -c ft_client.c
+
+nodeFT.o: nodeFT.c dynarray.h nodeFT.h path.h a4def.h
+	$(GCC) -g -c nodeFT.c
+
+ft.o: ft.c dynarray.h nodeFT.h ft.h path.h a4def.h
+	$(GCC) -g -c ft.c

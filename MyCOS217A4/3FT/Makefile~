@@ -1,0 +1,41 @@
+#--------------------------------------------------------------------
+# Makefile for Assignment 4, Part 3
+# Invoke with the command:
+# 	make -f Makefile
+# Author: Vikram Kakaria and Saurish Srivastava '27
+#--------------------------------------------------------------------
+
+# Macros
+#CC = gcc217
+CC = gcc217m
+#CFLAGS = 
+CFLAGS = -g
+
+# Dependency rules for non-file targets
+all: ft
+
+clean:
+	rm -f ft meminfo*.out
+
+clobber: clean
+	rm -f dynarray.o path.o ft.o nodeFT.o ft_client.o *~
+
+# Dependency rules for file targets
+ft: dynarray.o path.o ft.o nodeFT.o ft_client.o
+	$(CC) $(CFLAGS) dynarray.o path.o ft.o nodeFT.o ft_client.o \
+	-o ft
+
+dynarray.o: dynarray.c dynarray.h
+	$(CC) $(CFLAGS) -c dynarray.c
+
+path.o: path.c dynarray.h path.h a4def.h
+	$(CC) $(CFLAGS) -c path.c
+
+ft_client.o: ft_client.c ft.h a4def.h
+	$(CC) $(CFLAGS) -c ft_client.c
+
+ft.o: ft.c dynarray.h path.h a4def.h ft.h nodeFT.h
+	$(CC) $(CFLAGS) -c ft.c
+
+nodeFT.o: nodeFT.c dynarray.h nodeFT.h path.h a4def.h
+	$(CC) $(CFLAGS) -c nodeFT.c

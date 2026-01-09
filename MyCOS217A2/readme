@@ -1,0 +1,140 @@
+Assignment 2 readme File
+
+------------------------------------------------------------------------
+What is your name?
+
+Vikram Kakaria
+
+------------------------------------------------------------------------
+What authorized sources of information did you use to complete the
+assignment? COPY THE LIST of authorized sources of information given
+in the "Policies" web page (also available on armlab in the file
+~cos217/AuthorizedSourcesList ) to this section of the readme file,
+and edit it as appropriate.
+
+The course's lectures.
+
+The course's precepts.
+
+The course's website.
+
+Documents that are referenced directly by the course's website. Such
+documents include the course's lecture slides and precept handouts.
+
+The course's current staff members outside of class time through
+office hours.
+
+Current Intro Lab TAs through visits to the Intro COS Lab.
+
+------------------------------------------------------------------------
+What unauthorized sources of information did you use to complete the
+assignment? List any unauthorized sources of information that you used
+to complete the assignment, and describe how you used them. The course
+"Policies" web page defines unauthorized sources of information, and
+any source that you have used but not listed in the authorized sources
+should be included here. Please note that using an unauthorized source
+may trigger a course penalty, and depending on the nature of the
+interaction, may additionally require the interaction being reported
+to the Committee on Discipline. Write "None" if you used no
+unauthorized sources of information.
+
+None
+
+------------------------------------------------------------------------
+In fulfillment of the requirement from section 2.4.3 of the Academic
+Regulations in Princeton's Rights, Rules, Responsibilities guide,
+enter your name in the space below the following affirmation:
+
+This paper represents my own work in accordance with University
+regulations.
+
+Vikram Kakaria
+
+------------------------------------------------------------------------
+What is your assessment of the assignment? Was it helpful? Was it fun?
+
+I thought that the assignment was quite helpful in teaching me about
+pointers. I learned a lot and appreciated seeing both approaches
+side-by-side in stra.c (array-based implementation) and strp.c
+(pointer-based implementation). The one thing that I wish future
+assignments could include would be more explicit instructions for
+testing the files. If the exact commands were given, this would help a
+great deal. For example, I spent almost an hour typing the command
+gcc217 stra.c teststr.c -o stra, without realizing that the end file
+should be teststr, not stra. If these instructions were explicitly
+given, I would greatly appreciate it. Besides this, I thought the
+assignment was interesting and somewhat fun.
+
+------------------------------------------------------------------------
+(optional) What information can you provide about your submission that
+will help your grader to grade it in the most favorable light? In
+particular, what bugs are in your submission?
+
+I had no specific bugs present in my code. I tried to comment my code
+a great deal, so any variables or lines of code that may seem somewhat
+unclear can likely be explained by my comments above the statements.
+
+------------------------------------------------------------------------
+What warnings does splint generate on stra.c, and what are your
+disagreements with them? Copy the splint warnings here, and express your
+disagreement after each warning. If there are no warnings, then write
+"None."
+
+None.
+
+------------------------------------------------------------------------
+What warnings does critTer generate on stra.c, and what are your
+disagreements with them? Copy the critTer warnings here, and express
+your disagreement after each warning. If there are no warnings, then
+write "None."
+
+None.
+
+------------------------------------------------------------------------
+What warnings does splint generate on strp.c, and what are your
+disagreements with them? Copy the splint warnings here, and express your
+disagreement after each warning. If there are no warnings, then write
+"None."
+
+None.
+
+------------------------------------------------------------------------
+What warnings does critTer generate on strp.c, and what are your
+disagreements with them? Copy the critTer warnings here, and express
+your disagreement after each warning. If there are no warnings, then
+write "None."
+
+None.
+
+------------------------------------------------------------------------
+What warnings does splint generate on replace.c, and what are your
+disagreements with them? Copy the splint warnings here, and express your
+disagreement after each warning. If there are no warnings, then write
+"None."
+
+None.
+
+------------------------------------------------------------------------
+What warnings does critTer generate on replace.c, and what are your
+disagreements with them? Copy the critTer warnings here, and express
+your disagreement after each warning. If there are no warnings, then
+write "None."
+
+None.
+
+------------------------------------------------------------------------
+Is it possible for Str_copy or Str_concat to call assert to verify
+that the destination memory area specified by the caller is large
+enough? Explain.
+
+It is not possible for Str_copy or Str_concat to call the assert
+function to verify that the caller's destination memory area is large
+enough.
+
+This is because the two pointer arguments are the same size, as all
+pointers are 8 bytes in a 64-bit system. So, the assert function would
+have an always true result when checking the sizeof each pointer. For
+example, sizeof(dest) would always equal sizeof(start) for the
+Str_copy function, with both function calls returning a value of 8. 
+
+------------------------------------------------------------------------

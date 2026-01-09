@@ -1,0 +1,48 @@
+Textual representation of the DFA for decomment.c, involving
+decommenting logic for states and state transitions.
+
+Note: Putting just one double-quotation mark results in an unclosed
+string, so the STRING states are actually triggered by one
+double-quotation mark, but this is indicated with a \"  below, just
+for the purposes of proper formatting of this DFA file.
+
+---------------------------------
+States
+---------------------------------
+START (accept) <-- the start state
+   /: SLASH
+   \": STRING
+   ': CHAR
+   other: START
+
+SLASH (accept)
+   /: SLASH
+   *: COMMENT
+   \": STRING
+   ': CHAR
+   other: START
+
+COMMENT (reject)
+   *: STAR
+   other: COMMENT
+
+STAR (reject)
+   *: STAR
+   /: START
+   other: COMMENT
+
+STRING (accept)
+   \": START
+   \: ESCAPE_STRING
+   other: STRING
+
+CHAR (accept)
+   ': START
+   \: ESCAPE_CHAR
+   other: CHAR
+
+ESCAPE_CHAR (accept)
+   any: CHAR
+
+ESCAPE_STRING (accept)
+   any: STRING
