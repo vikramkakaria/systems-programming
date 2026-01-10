@@ -1,3 +1,1 @@
-# Assignment 5 - Assembly
-
-This repository contains the provided files for Assignment 5.
+This repository contains the files for an assembly language project, involving Big Integers and latency optimization.
